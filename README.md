@@ -1,5 +1,9 @@
 # BlinkImg
 
+## [⬇ Download for Windows](https://github.com/rohvynx7/BlinkImg/releases/latest/download/BlinkImg-Setup.exe)
+
+Prefer no install? [Portable zip](https://github.com/rohvynx7/BlinkImg/releases/latest/download/BlinkImg-portable.zip).
+
 A small, quick photo viewer for Windows. It shows pictures and does nothing
 else: no editing, no library, no account.
 
